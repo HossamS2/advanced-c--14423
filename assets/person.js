@@ -8,7 +8,7 @@ window.PERSON = {
   "a2": "#c4b5fd",
   "a3": "#ddd6fe",
   "badge": "Alaa Emad",
-  "hello": "<bdi><b>Alaa</b></bdi>، التحدي ده مخصوص ليك، وكل سؤال فيه بيوريك مستواك الحقيقي.",
+  "hello": "<bdi><b>Alaa</b></bdi>، ",
   "reportHello": "<b>Alaa</b>، ده تقريرك",
   "surprise": "مفاجأة يا <b>Alaa</b>: لو غلطت في سؤال، اقرأ الشرح مرة وارجع له بعد شوية — أسرع من الحفظ.",
   "lines": {
